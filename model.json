@@ -1,0 +1,11 @@
+{
+  "components": [
+    {"id": "browser", "name": "Customer browser", "type": "client", "trust_zone": "internet"},
+    {"id": "api", "name": "Order API", "type": "api", "trust_zone": "application"},
+    {"id": "db", "name": "Orders database", "type": "database", "trust_zone": "data"}
+  ],
+  "flows": [
+    {"from": "browser", "to": "api", "data": "order request"},
+    {"from": "api", "to": "db", "data": "order record"}
+  ]
+}

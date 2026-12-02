@@ -1,0 +1,8 @@
+[project]
+name = "stride-mapper"
+version = "0.1.0"
+description = "Offline STRIDE threat-modeling checklist generator"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
